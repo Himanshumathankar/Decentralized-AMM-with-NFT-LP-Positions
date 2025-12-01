@@ -1,7 +1,5 @@
 # Deployment Instructions
 
-Since the environment does not have a configured Sui wallet with gas, the contracts could not be deployed to Testnet. However, here are the steps to deploy them:
-
 1. **Install Sui CLI**: Ensure you have the Sui CLI installed.
 2. **Configure Environment**:
    ```bash
