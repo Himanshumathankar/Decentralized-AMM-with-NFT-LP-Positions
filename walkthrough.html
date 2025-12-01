@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Decentralized AMM Walkthrough</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        h1 { color: #333; }
+        h2 { color: #666; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        pre { background: #f4f4f4; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        .success { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Decentralized AMM with NFT LP Positions</h1>
+    
+    <h2>Project Overview</h2>
+    <p>We have successfully built a decentralized AMM on Sui featuring:</p>
+    <ul>
+        <li><strong>Constant Product AMM</strong>: Standard x*y=k pools.</li>
+        <li><strong>StableSwap</strong>: Optimized for stable pairs.</li>
+        <li><strong>NFT LP Positions</strong>: Liquidity positions represented as NFTs.</li>
+        <li><strong>Fee Claiming</strong>: Explicit fee claiming mechanism for LPs.</li>
+    </ul>
+
+    <h2>Smart Contracts</h2>
+    <p>The following modules have been implemented:</p>
+    <ul>
+        <li><code>pool.move</code>: Core AMM logic.</li>
+        <li><code>stable_pool.move</code>: StableSwap logic.</li>
+        <li><code>lp_position.move</code>: NFT position management.</li>
+        <li><code>factory.move</code>: Pool creation factory.</li>
+    </ul>
+
+    <h2>Verification Results</h2>
+    <p>All unit and integration tests have passed.</p>
+    <pre>
+[ PASS    ] sui_amm::pool_tests::test_create_pool
+[ PASS    ] sui_amm::pool_tests::test_add_liquidity
+[ PASS    ] sui_amm::pool_tests::test_swap
+[ PASS    ] sui_amm::pool_tests::test_swap_and_claim_fees
+[ PASS    ] sui_amm::integration_tests::test_stable_swap_flow
+
+Test result: OK. Total tests: 5; passed: 5; failed: 0
+    </pre>
+    <p class="success">Status: VERIFIED</p>
+
+    <h2>Deployment</h2>
+    <p>Deployment instructions are available in <code>deployment.md</code>.</p>
+</body>
+</html>
