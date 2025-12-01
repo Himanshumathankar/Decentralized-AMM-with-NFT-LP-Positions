@@ -46,3 +46,11 @@ dependencies = [
 compiler-version = "1.61.2"
 edition = "2024.beta"
 flavor = "sui"
+
+[env]
+
+[env.testnet]
+chain-id = "4c78adac"
+original-published-id = "0xb4da52d2b846ad03602d773fa85acf9a018ca5cd0eef3da1b16f9a0475b73e3d"
+latest-published-id = "0xb4da52d2b846ad03602d773fa85acf9a018ca5cd0eef3da1b16f9a0475b73e3d"
+published-version = "1"
